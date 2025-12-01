@@ -1,0 +1,302 @@
+/* ===== Registration Page ===== */
+.registration-container {
+  max-width: 420px;
+  margin: 120px auto;
+  padding: 40px 35px;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  font-family: "Poppins", sans-serif;
+  transition: all 0.3s ease-in-out;
+}
+
+.registration-container:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.registration-container h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 25px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  position: relative;
+}
+
+.registration-container h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: #fca120;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* ===== Form ===== */
+.registration-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.registration-form label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #555;
+}
+
+.registration-form input {
+  padding: 12px 14px;
+  font-size: 15px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  outline: none;
+  background-color: #fafafa;
+}
+
+.registration-form input:focus {
+  border-color: #fca120;
+  background-color: #fff;
+  box-shadow: 0 0 8px rgba(252, 161, 32, 0.3);
+}
+
+/* ===== Button ===== */
+.registration-form button {
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #fca120, #f57c00);
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+}
+
+.registration-form button:hover {
+  background: linear-gradient(135deg, #ffb74d, #f57c00);
+  box-shadow: 0 6px 15px rgba(245, 124, 0, 0.4);
+  transform: translateY(-1px);
+}
+
+/* ===== Tablet Responsive (768px - 900px) ===== */
+@media (max-width: 900px) {
+  .registration-container {
+    max-width: 400px;
+    margin: 100px auto;
+    padding: 35px 30px;
+  }
+
+  .registration-container h2 {
+    font-size: 1.85rem;
+    margin-bottom: 22px;
+  }
+
+  .registration-form {
+    gap: 16px;
+  }
+
+  .registration-form label {
+    font-size: 14.5px;
+  }
+
+  .registration-form input {
+    font-size: 14.5px;
+    padding: 11px 13px;
+  }
+
+  .registration-form button {
+    font-size: 15.5px;
+    padding: 11px;
+  }
+}
+
+/* ===== Mobile Responsive (max-width: 768px) ===== */
+@media (max-width: 768px) {
+  .registration-container {
+    max-width: 90%;
+    width: 90%;
+    margin: 80px auto;
+    padding: 32px 28px;
+    border-radius: 14px;
+  }
+
+  .registration-container:hover {
+    transform: translateY(-2px);
+  }
+
+  .registration-container h2 {
+    font-size: 1.7rem;
+    margin-bottom: 20px;
+    letter-spacing: 0.8px;
+  }
+
+  .registration-container h2::after {
+    width: 50px;
+    height: 2.5px;
+    margin: 8px auto 0;
+  }
+
+  .registration-form {
+    gap: 15px;
+  }
+
+  .registration-form label {
+    font-size: 14px;
+  }
+
+  .registration-form input {
+    font-size: 14px;
+    padding: 11px 12px;
+  }
+
+  .registration-form button {
+    font-size: 15px;
+    padding: 11px;
+  }
+}
+
+/* ===== Small Mobile (max-width: 600px) ===== */
+@media (max-width: 600px) {
+  .registration-container {
+    width: 92%;
+    padding: 30px 24px;
+    margin: 100px auto;
+    border-radius: 12px;
+  }
+
+  .registration-container h2 {
+    font-size: 1.6rem;
+    margin-bottom: 18px;
+  }
+
+  .registration-container h2::after {
+    width: 45px;
+  }
+
+  .registration-form {
+    gap: 14px;
+  }
+
+  .registration-form label {
+    font-size: 13.5px;
+  }
+
+  .registration-form input {
+    font-size: 14px;
+    padding: 10px 12px;
+    border-radius: 7px;
+  }
+
+  .registration-form button {
+    font-size: 15px;
+    padding: 10px;
+    border-radius: 7px;
+  }
+}
+
+/* ===== Extra Small Mobile (max-width: 480px) ===== */
+@media (max-width: 480px) {
+  .registration-container {
+    width: 94%;
+    padding: 28px 20px;
+    margin: 100px auto;
+    border-radius: 12px;
+  }
+
+  .registration-container:hover {
+    transform: translateY(-1px);
+  }
+
+  .registration-container h2 {
+    font-size: 1.5rem;
+    margin-bottom: 16px;
+    letter-spacing: 0.6px;
+  }
+
+  .registration-container h2::after {
+    width: 40px;
+    height: 2px;
+  }
+
+  .registration-form {
+    gap: 13px;
+  }
+
+  .registration-form label {
+    font-size: 13px;
+  }
+
+  .registration-form input {
+    font-size: 13px;
+    padding: 10px 11px;
+  }
+
+  .registration-form button {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
+
+/* ===== Very Small Mobile (max-width: 360px) ===== */
+@media (max-width: 360px) {
+  .registration-container {
+    width: 95%;
+    padding: 25px 18px;
+    margin: 100px auto;
+  }
+
+  .registration-container h2 {
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+  }
+
+  .registration-container h2::after {
+    width: 35px;
+  }
+
+  .registration-form {
+    gap: 12px;
+  }
+
+  .registration-form label {
+    font-size: 12.5px;
+  }
+
+  .registration-form input {
+    font-size: 12.5px;
+    padding: 9px 10px;
+  }
+
+  .registration-form button {
+    font-size: 13.5px;
+    padding: 9px;
+  }
+}
+
+/* ===== Landscape Mobile (max-height: 500px) ===== */
+@media (max-height: 500px) and (orientation: landscape) {
+  .registration-container {
+    margin: 30px auto;
+    padding: 25px 30px;
+  }
+
+  .registration-container h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+  }
+
+  .registration-form {
+    gap: 12px;
+  }
+
+  .registration-form input,
+  .registration-form button {
+    padding: 9px 12px;
+  }
+}

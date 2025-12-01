@@ -1,0 +1,123 @@
+.about-container {
+  max-width: 1000px;
+  margin: 120px auto;
+  padding: 40px 30px;
+  background: #fffaf4;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+/* HEADER */
+.about-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.about-header h1 {
+  font-size: 42px;
+  background: linear-gradient(90deg, #fca120, #f77f00, #fca120);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientShift 5s infinite linear;
+}
+
+.about-header span {
+  font-weight: 700;
+}
+
+.about-header p {
+  font-size: 18px;
+  color: #444;
+  margin-top: 10px;
+}
+
+/* CONTENT */
+.about-content {
+  text-align: center;
+  color: #555;
+  line-height: 1.8;
+  font-size: 17px;
+  margin-bottom: 50px;
+  padding: 0 15px;
+}
+
+/* HIGHLIGHT SECTIONS */
+.about-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.highlight-card {
+  background: #fff;
+  border: 2px solid #fca120;
+  border-radius: 12px;
+  padding: 25px;
+  width: 45%;
+  min-width: 280px;
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 4px 10px rgba(252, 161, 32, 0.15);
+}
+
+.highlight-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(252, 161, 32, 0.25);
+  background: #fff3e0;
+}
+
+.highlight-card h2 {
+  color: #f77f00;
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.highlight-card p {
+  color: #555;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+strong {
+  color: #fca120;
+}
+
+/* ANIMATIONS */
+@keyframes gradientShift {
+  0% { background-position: 0%; }
+  100% { background-position: 100%; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  .about-container {
+    padding: 25px 15px;
+  }
+
+  .about-header h1 {
+    font-size: 34px;
+  }
+
+  .highlight-card {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-header h1 {
+    font-size: 28px;
+  }
+
+  .about-header p,
+  .about-content p,
+  .highlight-card p {
+    font-size: 14px;
+  }
+}
